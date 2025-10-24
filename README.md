@@ -1,3 +1,7 @@
+#Nama : Selsa Trikartika
+#Npm : 4523210102
+#Praktek PBW
+
 # 🏫 Website SMP Mentari Ceria
 
 Aplikasi website sekolah berbasis Laravel yang menampilkan informasi kegiatan sekolah dan fitur buku tamu digital untuk SMP Mentari Ceria.
@@ -8,19 +12,9 @@ Aplikasi website sekolah berbasis Laravel yang menampilkan informasi kegiatan se
   <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite">
 </p>
 
-## 📋 Daftar Isi
+## 📸 Screenshoot Hasil 
 
-- [Tentang Aplikasi](#-tentang-aplikasi)
-- [Fitur Utama](#-fitur-utama)
-- [Tech Stack](#-tech-stack)
-- [Persyaratan Sistem](#-persyaratan-sistem)
-- [Instalasi](#-instalasi)
-- [Penggunaan](#-penggunaan)
-- [Struktur Database](#-struktur-database)
-- [Struktur Project](#-struktur-project)
-- [Pengembangan](#-pengembangan)
-- [Testing](#-testing)
-- [Lisensi](#-lisensi)
+<img width="1920" height="1080" alt="Screenshot (294)" src="https://github.com/user-attachments/assets/77a53f51-107f-4167-a2a2-da66523308f1" />
 
 ## 🎯 Tentang Aplikasi
 
