@@ -1,8 +1,6 @@
-#Nama : Selsa Trikartika
-#Npm : 4523210102
-#Praktek PBW
-
 # 🏫 Website SMP Mentari Ceria
+
+Selsa Trikartika - 4523210102
 
 Aplikasi website sekolah berbasis Laravel yang menampilkan informasi kegiatan sekolah dan fitur buku tamu digital untuk SMP Mentari Ceria.
 
