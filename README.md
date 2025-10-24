@@ -13,6 +13,8 @@ Aplikasi website sekolah berbasis Laravel yang menampilkan informasi kegiatan se
 ## 📸 Screenshoot Hasil 
 
 <img width="1920" height="1080" alt="Screenshot (294)" src="https://github.com/user-attachments/assets/77a53f51-107f-4167-a2a2-da66523308f1" />
+<img width="1033" height="559" alt="Screenshot 2025-10-24 143249" src="https://github.com/user-attachments/assets/cce7d4bc-10e2-4068-b0b7-aee706d56faf" />
+<img width="1920" height="1080" alt="Screenshot (295)" src="https://github.com/user-attachments/assets/3fe4014b-e8e3-48f1-971a-a8be4cc656bf" />
 
 ## 🎯 Tentang Aplikasi
 
